@@ -34,6 +34,7 @@ I interpret this as: consistency in building matters more than perfection in pla
 
 ## 🧠 My Focus Areas
 - Backend Development
+- Problem Solving (DSA)
 - System Design
 - Full Stack Development
 - AI Integrations
@@ -42,7 +43,6 @@ I interpret this as: consistency in building matters more than perfection in pla
 - Distributed Systems
 - API Development
 - Performance Optimization
-- Problem Solving (DSA)
 - DevOps
 
 
